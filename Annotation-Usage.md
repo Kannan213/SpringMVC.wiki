@@ -36,6 +36,7 @@ BindingResult Interface -- provides error handling in default data binding provi
 -- When we include localChangeIntercepter in spring's configuration file it is mandatory to include cookieLocaleResolver bean in the spring configuration file.
 
 **Handling Exception in Spring:**
+
 1. We have to identify list of exception that might occurred.
 2. @ExceptionHandler - in method level will handle the exception in controller class.
 3. If we include specific jsp for each exception then the method which uses @ExceptionHandler annotation should return the jsp name.
