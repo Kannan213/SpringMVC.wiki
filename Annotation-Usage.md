@@ -28,3 +28,9 @@ BindingResult Interface -- provides error handling in default data binding provi
 
 ** Internationalization and Localization: **
 - In order to that, we have to make all the hard coded string values in jsp files to <spring:message code="label.Student Name"/>. And put this label value in properties files which has specific language name in its file like <StudentMessages_en> for english and <StudentMessages_fr> for french. Include this properties configuration in spring-servlet.xml file. 
+
+* Include two links - English and French at the top the jsp page.
+* Register the intercepter with the name localChangeIntercepter in the spring's configuration file.
+* Include an entry of cookieLocaleResolver bean in the spring configuration file.
+
+-- When we include localChangeIntercepter in spring's configuration file it is mandatory to include cookieLocaleResolver bean in the spring configuration file.
