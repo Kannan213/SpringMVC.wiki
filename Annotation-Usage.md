@@ -10,3 +10,7 @@ BindingResult Interface -- provides error handling in default data binding provi
 
 @Pattern(Uses regular expression), @Size(Max and Min size for fields), @Past(Used in date parameter) - All are used for form validation purpose.
 
+**Steps to perform before handling request**
+* Include Java class which extends HandlerIntercepterAdapter class and override its method called preHandle
+* Write code to handle the request in preHandle method.
+* Put an entry of this class in spring configuration file.
