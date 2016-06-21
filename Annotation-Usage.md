@@ -50,3 +50,8 @@ BindingResult Interface -- provides error handling in default data binding provi
 `		return "NullPointerException";`
 
 `	}`
+
+4. @ExceptionHandler annotation only applicable in controller class. If we have more than one controller class which throw same exception, then we have to handle same exception in each controller class. To over come from that spring introduce annotation named @ControllerAdvice which can be given at class level. All the method which uses @ExceptionHandler can be put in to this class which will be applicable as global one. 
+ 
+     - If same exception thrown from different controller class, this class (which has @ControllerAdvise at class level) will response with respective methods.
+
