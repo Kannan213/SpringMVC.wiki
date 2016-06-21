@@ -8,3 +8,5 @@ BindingResult Interface -- provides error handling in default data binding provi
 
 @InitBinder - It is used to customize the spring default data binding concept.
 
+@Pattern(Uses regular expression), @Size(Max and Min size for fields), @Past(Used in date parameter) - All are used for form validation purpose.
+
