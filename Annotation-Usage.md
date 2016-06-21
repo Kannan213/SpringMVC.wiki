@@ -15,3 +15,12 @@ BindingResult Interface -- provides error handling in default data binding provi
 * Write code to handle the request in preHandle method.
 * Put an entry of this class in spring configuration file.
 * preHandle override method returns boolean value. If it returns true, the application will process further. If it returns false then application will stop the request.
+* postHandle method will be executed after completing request.
+* afterCompilation method will be executed after handler return the view.
+* We can also customize the intercepter for the specific url comes in the request.
+`<mvc:interceptors>
+	<mvc:interceptor>
+		<mvc:mapping path="/admissionForm.html"/>
+		<bean class="com.intercepter.DayOfWeekBasedIntercepter"></bean>
+	</mvc:interceptor>
+	</mvc:interceptors>`
